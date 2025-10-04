@@ -3,13 +3,13 @@ themes:
     applicationBackground: f0f3f9
     textColor: 000000
     operatorBackground: f7f9fc
-    numbersBackground: ffffff
+    numbersBackground: 0066cc
     btnEqualTextColor: ffffff
     btnEqualBackground: 0067c0
   - name: Dark
     applicationBackground: 1c2028
     textColor: ffffff
     operatorBackground: 2d333d
-    numbersBackground: 363c47
+    numbersBackground: 0066cc
     btnEqualTextColor: ffffff
     btnEqualBackground: 4cc2ff
